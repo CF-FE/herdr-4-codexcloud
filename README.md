@@ -2,6 +2,8 @@
 
 **历史方案 · 2026-11-21 退役。** 此仓仅保存 Herdr 旧方案、实现与验收证据。现行任务、进度和验收在 Multica 项目及其关联任务维护。 [现行协作入口](https://github.com/CF-FE/multica-4-dot/blob/main/skills/workspace-coordination/SKILL.md)。以下导航和命令记录历史采用范围。
 
+2026-12-23 维护指针。Hindsight 云端网关已迁至 JP，Vultr 保留 HTTPS 和转发。部署、升级和恢复请查 [现行网关运维](https://github.com/ghyghoo8/create-network-sh/blob/main/fastmcp/hindsight-memory/README.md#升级与回退) 与 [入口与两端转发核对](https://github.com/ghyghoo8/create-network-sh/blob/main/ingress/README.md#跨机转发核对)。本仓继续归档。
+
 Super-Agent 的需求入口由公子与云端Dot组成，下游分为项目协调层和 Worker 执行层。云端Dot交办和汇报，项目负责人或另行指定的验收者决定成果是否放行。[全局架构图](docs/architecture.md#整套协作分工) · [协作规范](docs/coordination-policy.md#1-默认分工与取舍)
 
 ## 历史资料索引

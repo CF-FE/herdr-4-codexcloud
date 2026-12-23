@@ -2,6 +2,8 @@
 
 # VPS 服务与旧控制支路指引
 
+> 本文保存 2026-11 的 VPS 布局。2026-12-23 已核对 Task Mailbox、Hindsight、Decision Service 和 Multica Backend 应用在 JP，Vultr 保留公网与转发。勿据下文恢复旧应用。见 [入口与两端转发核对](https://github.com/ghyghoo8/create-network-sh/blob/main/ingress/README.md#跨机转发核对)。
+
 修订日期：2026-11-03。本页只维护 VPS 的服务职责、固定安装归属、容量口径和旧任务恢复入口。整体拓扑与各端组件见[架构](architecture.md)，EasyTier／SSH 见[网络方案](networking-plan.md)，当前采用与历史回执见[状态总表](status.md)及[冻结历史](history/status-through-2026-11-03.md)。
 
 VPS 当前承载 Task Mailbox、原 Gitee MCP 和 HTTPS 接入；Mac 常在线承载项目 Lead、协调桥与显式执行适配器。Mac → Win 的 LAN SSH 主链不经 VPS。VPS 的旧 Herdr profile、网络与在途引用保留用于原任务对账，不因新入口建立而迁移或清除。

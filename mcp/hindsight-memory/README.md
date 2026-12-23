@@ -53,6 +53,8 @@ VPS 层拥有调用预算：单次最多 90 秒、总计最多 180 秒，默认�
 
 ## 验证、升级与撤回
 
+> 下文保存历史 Win 适配与客户端验证方法。2026-12-23 后的云端网关升级见 [现行网关运维](https://github.com/ghyghoo8/create-network-sh/blob/main/fastmcp/hindsight-memory/README.md#升级与回退)。变更 Win 脚本路径、解释器或启动参数时，同步核对 JP 专用 SSH 身份的强制命令白名单，分别验证 stdio MCP、API relay 和额外命令拒绝。
+
 先以 stdio `initialize`／`tools/list` 验证连通和 bank schema，不调用模型。协议扩展使用合成上游验证；已有部署、自启和 GPU 基线不重复验证。客户端矩阵记录配置、原生发现、调用及待验范围；云端采用须独立取得原生工具活动。
 
 升级先核源提交和文件 hash，复制明确文件到私有运行目录；新 MCP 连接加载新代码，不重启整个 Hindsight 栈。更换依赖或上游版本前核工具 schema。撤回时按对应宿主移除本轮新增的 MCP 条目或插件；Codex 通过宿主卸载插件，不恢复旧条目形成重复入口。共享 Skill 和 Mac LAN 客户端仍可能供其他 Harness 使用，移除前核对实际使用者。不删除记忆 bank、业务检查点或其他客户端配置。API 兜底失败与未知写入沿原任务留待补信息，确定步骤照常继续。

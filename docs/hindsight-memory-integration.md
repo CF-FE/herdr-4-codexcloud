@@ -1,5 +1,7 @@
 # Hindsight 项目共享记忆接入与实施
 
+> **历史接入记录。** 2026-12-23 起，云端 Hindsight 请求经 Vultr 的 HTTPS 入口转到 JP 网关，再由 JP 通过受限 SSH 访问 Win 的 stdio MCP 或 API relay。原生服务和记忆数据留在 Win。Decision Service 的私网 reader 是独立路径。升级与核验请查 [现行网关运维](https://github.com/ghyghoo8/create-network-sh/blob/main/fastmcp/hindsight-memory/README.md#升级与回退)。下文的单台 VPS 布局、网络调优和职责分配保留当时语境。
+
 修订日期：2026-11-09。Mac／VPS 11 月 5 日部署对齐、读取、修复后的提取与来源读回已有回执；11 月 9 日 Decision Service 跨 bank 读取及 Win Luna 候选级拒答补丁已取得工程证据。各 Harness 和 Codex Cloud 托管作业的采用仍分别记录。公子授权由现有 Hindsight 实施会话主责、连通性维护会话协助，原审核窗口负责工程审核验收；复用 `vps-vultr` 与已有 VPS ↔ win-work EasyTier，将云端Dot和 Codex Cloud 纳入接入范围。[ADR-002](decisions/002-shared-project-memory.md)记录取舍；本页拥有合同、分工与验收要求，最近观测集中在[状态总表](status.md#当前结论)。
 
 ## 1. 目标与当前依据

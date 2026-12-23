@@ -118,6 +118,8 @@ Mac 到 VPS SSH 成功不证明 Dot 原生任务权限。默认网关和 DNS 已
 
 ### 日常核对与恢复入口
 
+> 2026-12-23 维护指针。下列双节点操作属于历史环境。现行公网入口仍在 Vultr，应用转发到 JP。网络排障先区分入口回环、私网转发、应用回环和 JP 到 Win 的上游连接，参见 [入口与两端转发核对](https://github.com/ghyghoo8/create-network-sh/blob/main/ingress/README.md#跨机转发核对)。
+
 先按故障所在路径定位，不因超时重建网络或 session：
 
 - **Mac → Win：**从 Mac 本地 `herdr machine list`／`machine status` 和准确 `--machine` 的只读列表核原目标；命令与参数见[试点指引](pilot.md#herdr-目标选择)。
